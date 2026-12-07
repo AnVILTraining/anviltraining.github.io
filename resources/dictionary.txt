@@ -22,11 +22,13 @@ GitHub
 glyphicons
 GREGoR
 HTTPS
+ICTS
 Kucher
 lightblue
 lightbox
 lightgreen
 ly
+miniCURE
 NHGRI
 NHGRI's
 OTTR
@@ -43,6 +45,7 @@ SRA
 subdir
 TBD
 th
+UE
 VRS
 walkthrough
 Workspaces
