@@ -1,54 +1,5 @@
 [
   {
-    "objectID": "anvil101.html",
-    "href": "anvil101.html",
-    "title": "AnVIL 101",
-    "section": "",
-    "text": "Recurring virtual workshop introducing the basics of AnVIL. Join us to get a quick tour of AnVIL and receive hands-on support launching your first cloud computing environment.\nOfferings:\nPlease follow the instructions to register for the workshop and set up an AnVIL account, so that you can follow along with the workshop."
-  },
-  {
-    "objectID": "anvil101.html#video-recording",
-    "href": "anvil101.html#video-recording",
-    "title": "AnVIL 101",
-    "section": "Video Recording",
-    "text": "Video Recording\nCan’t wait for the next live workshop? Here’s a recording of a previous offering of AnVIL 101.\nNote that, to follow along, you will need an active Billing Project. If you join us for a live AnVIL 101 virtual workshop, we will take care of the Billing Project for you."
-  },
-  {
-    "objectID": "help.html",
-    "href": "help.html",
-    "title": "Getting Help",
-    "section": "",
-    "text": "You can get help at our Support Forum as well as through AnVIL’s component platforms. You can find core documentation at https://anvilproject.org/learn."
-  },
-  {
-    "objectID": "help.html#anvil-support-forum",
-    "href": "help.html#anvil-support-forum",
-    "title": "Getting Help",
-    "section": "AnVIL Support Forum",
-    "text": "AnVIL Support Forum\nTo ask a question or provide feedback, please feel free to reach out to us on the AnVIL Support Forum. You might also find your answer there!\nAnVIL Support Forum"
-  },
-  {
-    "objectID": "help.html#host-an-anvil-training",
-    "href": "help.html#host-an-anvil-training",
-    "title": "Getting Help",
-    "section": "Host an AnVIL Training",
-    "text": "Host an AnVIL Training\nThe AnVIL Project offers in-person training on a limited basis. Use the training request form to apply.\nRequest AnVIL Training"
-  },
-  {
-    "objectID": "help.html#getting-help-with-anvil-components-and-tools",
-    "href": "help.html#getting-help-with-anvil-components-and-tools",
-    "title": "Getting Help",
-    "section": "Getting Help with AnVIL Components and Tools",
-    "text": "Getting Help with AnVIL Components and Tools\nRefer to the following table for help links for AnVIL platform components and tools.\n\n\n\nComponent\nHelp Links\n\n\n\n\nBioconductor\nHelp Hub, Help Forum\n\n\nDockstore\nHelp Forum\n\n\nGalaxy\nHelp Forum, Chat\n\n\nTerra\nSupport Hub, Community Forum\n\n\n\n\nIf your question is more sensitive, please email our help desk."
-  },
-  {
-    "objectID": "events.html",
-    "href": "events.html",
-    "title": "More Events",
-    "section": "",
-    "text": "AnVIL provides workshops and demos at several genomics-focused events. These include conferences such as the American Society of Human Genetics Annual Meeting, the Galaxy and Bioconductor Community Conference, and various Cold Spring Harbor Lab meetings.\nCheck out the AnVIL Events Page for the most up to date list of events."
-  },
-  {
     "objectID": "acc.html",
     "href": "acc.html",
     "title": "AnVIL Community Conference",
@@ -67,7 +18,7 @@
     "href": "acc.html#acc-2026-aug-31-sept-1-cambridge-ma",
     "title": "AnVIL Community Conference",
     "section": "ACC 2026: Aug 31-Sept 1 – Cambridge, MA",
-    "text": "ACC 2026: Aug 31-Sept 1 – Cambridge, MA\nThanks for a great conference!\nVideo recordings are available on our ACC 2026 YouTube playlist\nWe’ll be posting other materials shortly.\n\n\n\n\n\nJoin the Mailing List\nMore details available in the ACC 2026 event announcement"
+    "text": "ACC 2026: Aug 31-Sept 1 – Cambridge, MA\nThanks for a great conference!\n\nConference report\nRecordings\nAbstract book\nEvent details"
   },
   {
     "objectID": "acc.html#past-conferences",
@@ -75,6 +26,62 @@
     "title": "AnVIL Community Conference",
     "section": "Past conferences",
     "text": "Past conferences\n\nACC 2025: Sept 3-5 – Nashville, TN\n\n\n\n\n\n\nConference report\nRecordings and slides\nEvent details\nCoFest\n\n\n\n\n\nACC 2024: Nov 12-13 – Cold Spring Harbor, NY\n\n\n\n\n\n\nConference report\nRecordings and slides\nEvent details\nCoFest"
+  },
+  {
+    "objectID": "videos.html",
+    "href": "videos.html",
+    "title": "Videos",
+    "section": "",
+    "text": "Many of our past training activities are available on the AnVIL YouTube channel. Here are some highlights:"
+  },
+  {
+    "objectID": "videos.html#anvil-in-2-minutes",
+    "href": "videos.html#anvil-in-2-minutes",
+    "title": "Videos",
+    "section": "AnVIL in 2 minutes",
+    "text": "AnVIL in 2 minutes\nBite-sized introductions to working on AnVIL."
+  },
+  {
+    "objectID": "videos.html#anvil-demos",
+    "href": "videos.html#anvil-demos",
+    "title": "Videos",
+    "section": "AnVIL Demos",
+    "text": "AnVIL Demos\n30 minute deep dives, exploring capabilities of the platform as well as research projects that are powered by AnVIL. Recorded from our live virtual AnVIL Demos. Join us each month for an opportunity to ask questions in real time!"
+  },
+  {
+    "objectID": "videos.html#anvil-101",
+    "href": "videos.html#anvil-101",
+    "title": "Videos",
+    "section": "AnVIL 101",
+    "text": "AnVIL 101\nRecording of our virtual AnVIL 101 workshop providing a quick tour of AnVIL and a walkthrough of launching your first cloud computing environment. Sign up for our next offering to receive hands-on help getting started with AnVIL."
+  },
+  {
+    "objectID": "videos.html#anvil-community-conference",
+    "href": "videos.html#anvil-community-conference",
+    "title": "Videos",
+    "section": "AnVIL Community Conference",
+    "text": "AnVIL Community Conference\nRecordings from our annual conference, including keynotes, talks and community discussion."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AnVIL Training",
+    "section": "",
+    "text": "AnVIL is NHGRI’s Genomic Data Science Analysis, Visualization, and Informatics Lab-Space. This site hosts all things AnVIL Training!"
+  },
+  {
+    "objectID": "index.html#get-started",
+    "href": "index.html#get-started",
+    "title": "AnVIL Training",
+    "section": "Get Started",
+    "text": "Get Started\n\nGet started on AnVIL with our AnVIL 101 virtual workshop\nFind help and get in touch with us through our community support forum\nAsk questions live at our monthly virtual AnVIL Demos\nCheck out our upcoming events for additional training opportunities, or browse our docs, tutorials and videos to start learning on your own"
+  },
+  {
+    "objectID": "index.html#support-for-groups",
+    "href": "index.html#support-for-groups",
+    "title": "AnVIL Training",
+    "section": "Support for Groups",
+    "text": "Support for Groups\n\nJoin our AnVIL Champions program, where we train community members to become local AnVIL experts"
   },
   {
     "objectID": "demos.html",
@@ -123,7 +130,7 @@
     "href": "tutorials.html",
     "title": "AnVIL Tutorials",
     "section": "",
-    "text": "While you can find core documentation at https://anvilproject.org/learn and https://support.terra.bio, we have also curated vignettes, courses, and books to guide you on your AnVIL journey. Please check out our full collection of AnVIL and related resources below!\nThis page was last updated on 19 November 2026."
+    "text": "While you can find core documentation at https://anvilproject.org/learn and https://support.terra.bio, we have also curated vignettes, courses, and books to guide you on your AnVIL journey. Please check out our full collection of AnVIL and related resources below!\nThis page was last updated on 07 December 2026."
   },
   {
     "objectID": "tutorials.html#anvil-materials",
@@ -140,59 +147,52 @@
     "text": "GDSCN Materials"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "AnVIL Training",
+    "objectID": "help.html",
+    "href": "help.html",
+    "title": "Getting Help",
     "section": "",
-    "text": "AnVIL is NHGRI’s Genomic Data Science Analysis, Visualization, and Informatics Lab-Space. This site hosts all things AnVIL Training!"
+    "text": "You can get help at our Support Forum as well as through AnVIL’s component platforms. You can find core documentation at https://anvilproject.org/learn."
   },
   {
-    "objectID": "index.html#get-started",
-    "href": "index.html#get-started",
-    "title": "AnVIL Training",
-    "section": "Get Started",
-    "text": "Get Started\n\nGet started on AnVIL with our AnVIL 101 virtual workshop\nFind help and get in touch with us through our community support forum\nAsk questions live at our monthly virtual AnVIL Demos\nCheck out our upcoming events for additional training opportunities, or browse our docs, tutorials and videos to start learning on your own"
+    "objectID": "help.html#anvil-support-forum",
+    "href": "help.html#anvil-support-forum",
+    "title": "Getting Help",
+    "section": "AnVIL Support Forum",
+    "text": "AnVIL Support Forum\nTo ask a question or provide feedback, please feel free to reach out to us on the AnVIL Support Forum. You might also find your answer there!\nAnVIL Support Forum"
   },
   {
-    "objectID": "index.html#support-for-groups",
-    "href": "index.html#support-for-groups",
-    "title": "AnVIL Training",
-    "section": "Support for Groups",
-    "text": "Support for Groups\n\nJoin our AnVIL Champions program, where we train community members to become local AnVIL experts"
+    "objectID": "help.html#host-an-anvil-training",
+    "href": "help.html#host-an-anvil-training",
+    "title": "Getting Help",
+    "section": "Host an AnVIL Training",
+    "text": "Host an AnVIL Training\nThe AnVIL Project offers in-person training on a limited basis. Use the training request form to apply.\nRequest AnVIL Training"
   },
   {
-    "objectID": "videos.html",
-    "href": "videos.html",
-    "title": "Videos",
+    "objectID": "help.html#getting-help-with-anvil-components-and-tools",
+    "href": "help.html#getting-help-with-anvil-components-and-tools",
+    "title": "Getting Help",
+    "section": "Getting Help with AnVIL Components and Tools",
+    "text": "Getting Help with AnVIL Components and Tools\nRefer to the following table for help links for AnVIL platform components and tools.\n\n\n\nComponent\nHelp Links\n\n\n\n\nBioconductor\nHelp Hub, Help Forum\n\n\nDockstore\nHelp Forum\n\n\nGalaxy\nHelp Forum, Chat\n\n\nTerra\nSupport Hub, Community Forum\n\n\n\n\nIf your question is more sensitive, please email our help desk."
+  },
+  {
+    "objectID": "events.html",
+    "href": "events.html",
+    "title": "More Events",
     "section": "",
-    "text": "Many of our past training activities are available on the AnVIL YouTube channel. Here are some highlights:"
+    "text": "AnVIL provides workshops and demos at several genomics-focused events. These include conferences such as the American Society of Human Genetics Annual Meeting, the Galaxy and Bioconductor Community Conference, and various Cold Spring Harbor Lab meetings.\nCheck out the AnVIL Events Page for the most up to date list of events."
   },
   {
-    "objectID": "videos.html#anvil-in-2-minutes",
-    "href": "videos.html#anvil-in-2-minutes",
-    "title": "Videos",
-    "section": "AnVIL in 2 minutes",
-    "text": "AnVIL in 2 minutes\nBite-sized introductions to working on AnVIL."
+    "objectID": "anvil101.html",
+    "href": "anvil101.html",
+    "title": "AnVIL 101",
+    "section": "",
+    "text": "Recurring virtual workshop introducing the basics of AnVIL. Join us to get a quick tour of AnVIL and receive hands-on support launching your first cloud computing environment.\nOfferings:\nPlease follow the instructions to register for the workshop and set up an AnVIL account, so that you can follow along with the workshop."
   },
   {
-    "objectID": "videos.html#anvil-demos",
-    "href": "videos.html#anvil-demos",
-    "title": "Videos",
-    "section": "AnVIL Demos",
-    "text": "AnVIL Demos\n30 minute deep dives, exploring capabilities of the platform as well as research projects that are powered by AnVIL. Recorded from our live virtual AnVIL Demos. Join us each month for an opportunity to ask questions in real time!"
-  },
-  {
-    "objectID": "videos.html#anvil-101",
-    "href": "videos.html#anvil-101",
-    "title": "Videos",
-    "section": "AnVIL 101",
-    "text": "AnVIL 101\nRecording of our virtual AnVIL 101 workshop providing a quick tour of AnVIL and a walkthrough of launching your first cloud computing environment. Sign up for our next offering to receive hands-on help getting started with AnVIL."
-  },
-  {
-    "objectID": "videos.html#anvil-community-conference",
-    "href": "videos.html#anvil-community-conference",
-    "title": "Videos",
-    "section": "AnVIL Community Conference",
-    "text": "AnVIL Community Conference\nRecordings from our annual conference, including keynotes, talks and community discussion."
+    "objectID": "anvil101.html#video-recording",
+    "href": "anvil101.html#video-recording",
+    "title": "AnVIL 101",
+    "section": "Video Recording",
+    "text": "Video Recording\nCan’t wait for the next live workshop? Here’s a recording of a previous offering of AnVIL 101.\nNote that, to follow along, you will need an active Billing Project. If you join us for a live AnVIL 101 virtual workshop, we will take care of the Billing Project for you."
   }
 ]
