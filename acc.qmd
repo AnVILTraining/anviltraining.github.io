@@ -12,19 +12,20 @@ Stay tuned for more details!
 
 ![](/assets/ACC/ACC_2027_location_announcement.png)
 
+<--- [Join the Mailing List](){.btn .btn-primary} -->
+
+<-- More details available in the [ACC 2027 event announcement]() -->
+
 ## ACC 2026: Aug 31-Sept 1 -- Cambridge, MA
 
 Thanks for a great conference!
 
-Video recordings are available on our [ACC 2026 YouTube playlist](https://www.youtube.com/playlist?list=PLf-1VFMcx5CA)
-
-We'll be posting other materials shortly.
+- [Conference report](https://anvilproject.org/news/2026/10/22/acc-2026-conference-report)
+- [Recordings](https://www.youtube.com/playlist?list=PLf-1VFMcx5CA)
+- [Abstract book](https://bit.ly/anvil2026-abstractbook)
+- [Event details](https://anvilproject.org/events/anvil2026-community-conference)
 
 [![](/assets/ACC/acc2026-handout.webp){width=80% fig-align="center"}](https://anvilproject.org/events/anvil2026-community-conference)
-
-[Join the Mailing List](https://lists.anvilproject.org/lists/acc2026.lists.anvilproject.org){.btn .btn-primary}
-  
-More details available in the [ACC 2026 event announcement](https://anvilproject.org/events/anvil2026-community-conference)
 
 ## Past conferences
 
