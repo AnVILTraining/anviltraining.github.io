@@ -12,9 +12,9 @@ Stay tuned for more details!
 
 ![](/assets/ACC/ACC_2027_location_announcement.png)
 
-<--- [Join the Mailing List](){.btn .btn-primary} -->
+<!-- [Join the Mailing List](){.btn .btn-primary} -->
 
-<-- More details available in the [ACC 2027 event announcement]() -->
+<!-- More details available in the [ACC 2027 event announcement]() -->
 
 ## ACC 2026: Aug 31-Sept 1 -- Cambridge, MA
 
