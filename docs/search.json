@@ -101,26 +101,33 @@
     "objectID": "demos.html#demos",
     "href": "demos.html#demos",
     "title": "AnVIL Demos",
-    "section": "2026 Demos",
-    "text": "2026 Demos\n\nJanuary 21: Supporting Self-Service Data Ingestion for AnVIL\nFebruary 18: Genomic analysis using seqr on AnVIL\nMarch 18: Open Discussion Forum\nApril 15: Open Discussion Forum\nMay 20: GREGoR Data Validation Pipelines\nJune 17: PRS Analysis in AnVIL\nJuly 15: Open Discussion Forum\nAugust 19: Open Discussion Forum\nSeptember 16: Open Discussion Forum\nOctober 21: A new Galaxy on AnVIL: lower costs, greater scale, and Galaxy 26.1\nNovember 18: CM4AI AnVIL Cell Map Prediction DREAM Challenge\nDecember 16: Demystifying Cloud Costs for AnVIL Researchers"
+    "section": "2027 Demos",
+    "text": "2027 Demos\n\nJanuary 20: Everything AnVIL Data Access\nFebruary 17: RNA-seq miniCURE\nMarch 17: 16S miniCURE\nApril 21: From Data Model to AnVIL Upload: Implementing GREGoR Data Submission in the ICTS Dashboard\nMay 19: UE5 Update\nJune 16: TBD\nJuly 21: TBD\nAugust 18: TBD\nSeptember 15: TBD\nOctober 20: TBD\nNovember 17: TBD\nDecember 15: TBD"
   },
   {
     "objectID": "demos.html#demos-1",
     "href": "demos.html#demos-1",
     "title": "AnVIL Demos",
-    "section": "2025 Demos",
-    "text": "2025 Demos\n\nJanuary 15: Getting Started and FastQC with Galaxy on AnVIL\nFebruary 19: Open Discussion Forum\nMarch 19: Variant Analysis with VRS Toolkit\nApril 16: Open Discussion Forum\nJune 18: Getting Started on AnVIL\nJuly 16: Open Discussion Forum\nAugust 20: Open Discussion Forum\nSeptember 17: Machine Learning with Galaxy-GLEAM\nOctober 15: All of Us + AnVIL Imputation Service\nNovember 19: AnVIL meets the new security requirements under the Genomic Data Sharing Policy\nDecember 17: Building Cohorts with AnVIL Data Explorer"
+    "section": "2026 Demos",
+    "text": "2026 Demos\n\nJanuary 21: Supporting Self-Service Data Ingestion for AnVIL\nFebruary 18: Genomic analysis using seqr on AnVIL\nMarch 18: Open Discussion Forum\nApril 15: Open Discussion Forum\nMay 20: GREGoR Data Validation Pipelines\nJune 17: PRS Analysis in AnVIL\nJuly 15: Open Discussion Forum\nAugust 19: Open Discussion Forum\nSeptember 16: Open Discussion Forum\nOctober 21: A new Galaxy on AnVIL: lower costs, greater scale, and Galaxy 26.1\nNovember 18: CM4AI AnVIL Cell Map Prediction DREAM Challenge\nDecember 16: Demystifying Cloud Costs for AnVIL Researchers"
   },
   {
     "objectID": "demos.html#demos-2",
     "href": "demos.html#demos-2",
     "title": "AnVIL Demos",
-    "section": "2024 Demos",
-    "text": "2024 Demos\n\nApril 18: Teaching on AnVIL\nOctober 24: Setting up a Data Model for Data Submission on AnVIL"
+    "section": "2025 Demos",
+    "text": "2025 Demos\n\nJanuary 15: Getting Started and FastQC with Galaxy on AnVIL\nFebruary 19: Open Discussion Forum\nMarch 19: Variant Analysis with VRS Toolkit\nApril 16: Open Discussion Forum\nJune 18: Getting Started on AnVIL\nJuly 16: Open Discussion Forum\nAugust 20: Open Discussion Forum\nSeptember 17: Machine Learning with Galaxy-GLEAM\nOctober 15: All of Us + AnVIL Imputation Service\nNovember 19: AnVIL meets the new security requirements under the Genomic Data Sharing Policy\nDecember 17: Building Cohorts with AnVIL Data Explorer"
   },
   {
     "objectID": "demos.html#demos-3",
     "href": "demos.html#demos-3",
+    "title": "AnVIL Demos",
+    "section": "2024 Demos",
+    "text": "2024 Demos\n\nApril 18: Teaching on AnVIL\nOctober 24: Setting up a Data Model for Data Submission on AnVIL"
+  },
+  {
+    "objectID": "demos.html#demos-4",
+    "href": "demos.html#demos-4",
     "title": "AnVIL Demos",
     "section": "2023 Demos",
     "text": "2023 Demos\n\nMarch 23: Introducing AnVIL and AnVIL Demos\nApril 27: Using the Human Pangenome on AnVIL\nMay 18: WARP Pipelines on AnVIL\nJune 22: Using Data Across AnVIL Multiple Workspaces\nJuly 20: Interactive Genomic Data Science with Bioconductor\nAugust 31: Galaxy on AnVIL\nSeptember 21: Epigenetics on AnVIL\nOctober 26: DUOS - A tour of the AnVIL’s innovative data sharing platform\nNovember 16: Machine Learning with Bioconductor: Introduction to deep learning for image classification and application of graph-based embedding for single-cell genomics\nDecember 13: Collecting and Subsetting SRA data"
@@ -130,7 +137,7 @@
     "href": "tutorials.html",
     "title": "AnVIL Tutorials",
     "section": "",
-    "text": "While you can find core documentation at https://anvilproject.org/learn and https://support.terra.bio, we have also curated vignettes, courses, and books to guide you on your AnVIL journey. Please check out our full collection of AnVIL and related resources below!\nThis page was last updated on 07 December 2026."
+    "text": "While you can find core documentation at https://anvilproject.org/learn and https://support.terra.bio, we have also curated vignettes, courses, and books to guide you on your AnVIL journey. Please check out our full collection of AnVIL and related resources below!\nThis page was last updated on 16 December 2026."
   },
   {
     "objectID": "tutorials.html#anvil-materials",
